@@ -154,8 +154,9 @@ export const finalCta = {
 export const footer = {
   legal: "© 2026 Architect's Studio · [REGISTERED ADDRESS] · GSTIN [NUMBER]",
   links: [
-    { label: "Privacy policy", href: "#" },
-    { label: "Refund policy", href: "#" },
+    { label: "Terms", href: "/terms" },
+    { label: "Privacy policy", href: "/terms#privacy" },
+    { label: "Refund policy", href: "/terms#refunds" },
   ],
 };
 

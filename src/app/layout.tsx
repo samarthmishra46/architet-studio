@@ -6,9 +6,12 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Architect's Studio — See your property before you build it",
+  title: {
+    default: "Architect's Studio — See your property before you build it",
+    template: "%s · Architect's Studio",
+  },
   description:
-    "Book a 30-minute consultation with Vibhor Garg, an architect who has designed hotels for close to 15 years. See your property exactly as guests will see it, before you build it.",
+    "Architect's Studio is the architecture practice of Vibhor Garg, who has designed hotels for close to 15 years. Design, 3D renders and construction-ready drawings for Airbnbs, homestays and boutique stays of up to 25 rooms.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
